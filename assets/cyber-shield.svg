@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" role="img" aria-labelledby="title desc">
+<title id="title">Cybersecurity shield illustration</title>
+<desc id="desc">A glowing blue shield protects connected nodes in a digital network.</desc>
+<defs>
+  <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#1264b5"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#168bd2" stop-opacity=".35"/><stop offset="1" stop-color="#168bd2" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<circle cx="310" cy="275" r="235" fill="url(#glow)"/>
+<circle cx="310" cy="275" r="190" fill="none" stroke="#1b6eaa" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="5 12"/>
+<g stroke="#2b8ec4" stroke-opacity=".55" stroke-width="2" fill="none">
+  <path d="M90 160L205 210L310 95L420 185L530 125M80 360L190 420L310 475L440 405L545 340"/>
+  <path d="M90 160L80 360M205 210L190 420M420 185L440 405M530 125L545 340"/>
+</g>
+<g fill="#38bdf8">
+  <circle cx="90" cy="160" r="6"/><circle cx="205" cy="210" r="5"/><circle cx="310" cy="95" r="6"/>
+  <circle cx="420" cy="185" r="5"/><circle cx="530" cy="125" r="6"/><circle cx="80" cy="360" r="5"/>
+  <circle cx="190" cy="420" r="6"/><circle cx="310" cy="475" r="5"/><circle cx="440" cy="405" r="6"/><circle cx="545" cy="340" r="5"/>
+</g>
+<path d="M310 132L450 184V292C450 385 391 446 310 482C229 446 170 385 170 292V184Z" fill="#0b2742" stroke="#38bdf8" stroke-width="5"/>
+<path d="M310 157L426 200V291C426 366 381 419 310 452C239 419 194 366 194 291V200Z" fill="url(#shield)" fill-opacity=".18" stroke="#1b8bc9" stroke-width="2"/>
+<path d="M264 291L297 324L362 250" fill="none" stroke="#a8edff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="310" cy="291" r="110" fill="none" stroke="#58c9f5" stroke-opacity=".18" stroke-width="2"/>
+<g fill="#b9ecff" font-family="Arial,sans-serif" font-size="13" letter-spacing="3"><text x="310" y="535" text-anchor="middle">SECURE YOUR DIGITAL WORLD</text></g>
+</svg>
